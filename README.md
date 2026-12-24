@@ -2,7 +2,7 @@
 
 # libft
 
-My own version of the basic C functions, written from scratch. It was my first project at 42, and I used it in most of the C projects after it.
+My own version of the basic C functions, written from scratch. It was my first project at 42.
 
 ## What is inside
 
